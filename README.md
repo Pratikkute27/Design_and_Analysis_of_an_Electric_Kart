@@ -42,7 +42,7 @@ Design-and-Analysis-of-an-Electric-Kart/
 
 ## Folder Description
 
-### `report/`
+### `docs/`
 Contains the final project report describing electric vehicle fundamentals, EV architecture, regenerative braking, DC motor working principles, suspension behavior, and the electric kart case study.
 
 ### `DC_Motor/`
